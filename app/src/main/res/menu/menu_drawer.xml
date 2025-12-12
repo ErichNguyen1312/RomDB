@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mn_TrangChu"
+        android:icon="@drawable/baseline_search_24"
+        android:title="Trang Chủ"/>
+
+
+    <item
+        android:id="@+id/mn_DanhSach"
+        android:icon="@drawable/baseline_search_24"
+        android:title="Danh Sách"/>
+
+
+    <item
+        android:id="@+id/mn_GioiThieu"
+        android:icon="@drawable/baseline_search_24"
+        android:title="Giới Thiệu"/>
+
+
+</menu>
+
